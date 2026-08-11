@@ -8,7 +8,7 @@ I build responsive, production-ready web applications — from pixel-perfect Fig
 - 🌱 Learning: TypeScript, Git workflows at scale, and deeper backend/API design patterns
 - 💼 Past: Frontend Developer @ Digitals Daddy · React Developer Intern @ TheGoodGameTheory · Web Development Intern @ Internship Studio
 - 🎓 B.Tech in Computer Science Engineering, Guru Tegh Bahadur Institute of Technology (2022–2026) — CGPA 8.5/10
-- 📫 Reach me: gurkirank64@gmail.com · [LinkedIn](https://www.linkedin.com/in/gurkirankaur-0308081b5)
+- 📫 Reach me: gurkirank64@gmail.com · [LinkedIn](https://www.linkedin.com/in/gurkiran-kaur-0308081b5/)
 
 ---
 
